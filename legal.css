@@ -1,0 +1,157 @@
+/* Import Font Orbitron */
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  font-family: "Orbitron", sans-serif;
+  background: #000;
+  color: #fff;
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0;
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+nav a {
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+}
+nav ul li a:hover,
+nav ul li a.active {
+  text-decoration: underline;
+  color: gold;
+}
+
+.nav-left {
+  position: absolute;
+  top: 25px;
+  left: 370px;
+}
+.nav-right {
+  position: absolute;
+  top: 25px;
+  right: 350px;
+}
+.nav-center {
+  margin: 0 50px; /* Tambahkan margin horizontal agar ada jarak dari menu */
+}
+.nav-center img {
+  width: 50px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  /* PENTING: Menambahkan padding-top agar konten tidak tertutup navbar fixed */
+  padding: 120px 20px 60px;
+}
+
+h1 {
+  font-family: "Orbitron", sans-serif;
+  color: #ffc107; /* Warna Emas/Kuning */
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+h2 {
+  font-family: "Orbitron", sans-serif;
+  color: #fff;
+  font-size: 1.8rem;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  border-left: 5px solid #ffc107;
+  padding-left: 15px;
+  font-weight: 700;
+}
+
+p,
+ul {
+  font-size: 1.05rem;
+  color: #ccc;
+  margin-bottom: 25px;
+  text-align: justify;
+}
+
+ul {
+  list-style-type: disc;
+  margin-left: 30px;
+  padding-left: 0;
+}
+
+ul li {
+  margin-bottom: 10px;
+}
+
+.date {
+  display: block;
+  text-align: center;
+  color: #888;
+  margin-bottom: 40px;
+  font-size: 0.9rem;
+}
+
+footer {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.footer-logo img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  color: #aaa;
+  margin: 0 15px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: gold;
+}
+
+footer p {
+  font-size: 0.9rem;
+  color: #888;
+  margin-top: 15px;
+  text-align: center;
+}

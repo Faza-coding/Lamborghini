@@ -1,0 +1,227 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  font-family: "Orbitron", sans-serif;
+  background: #000;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(6px);
+  z-index: 1000;
+
+  opacity: 0;
+  transform: translateY(-40px);
+  animation: fadeDown 1s ease forwards;
+}
+@keyframes fadeDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+nav a {
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+}
+nav a:hover,
+nav a.active {
+  color: gold;
+  text-decoration: underline;
+}
+
+.nav-left {
+  position: absolute;
+  left: 400px;
+}
+.nav-right {
+  position: absolute;
+  right: 340px;
+}
+.nav-center img {
+  width: 50px;
+}
+
+#hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: url("Foto2/siluet.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  filter: brightness(1.4) contrast(1.2); /* <-- TAMBAHAN INI */
+  position: relative;
+}
+
+/* Overlay tetap, tapi lebih tipis */
+#hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(
+    0,
+    0,
+    0,
+    0.45
+  ); /* <-- sebelumnya 0.75, sekarang lebih terang */
+  z-index: 1;
+}
+
+.hero-title {
+  font-size: 80px;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s ease;
+
+  z-index: 2; /* biar di depan overlay */
+}
+
+.hero-title.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.hero-text p {
+  font-size: 20px;
+  color: #ccc;
+  margin-top: 10px;
+}
+/* WRAPPER */
+.timeline-wrapper {
+  margin-top: 150px;
+  padding-bottom: 200px;
+  position: relative;
+}
+
+/* === GARIS TIMELINE TENGAH (FIGMA STYLE) === */
+.timeline-wrapper::before {
+  content: "";
+  position: absolute;
+  left: 50%; /* GARIS TEPAT DI TENGAH */
+  transform: translateX(-50%);
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: #ffd000;
+}
+
+/* ITEM */
+.timeline-item {
+  width: 85%;
+  margin: 150px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+
+  opacity: 0;
+  transform: translateY(60px);
+  transition: 0.8s ease;
+}
+.timeline-item.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* GAMBAR SAMA SEMUA */
+.timeline-img {
+  width: 430px;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.12);
+}
+
+/* DOT DI GARIS TIMELINE */
+.dot {
+  width: 26px;
+  height: 26px;
+  background: #ffd000;
+  border-radius: 50%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 120px;
+  box-shadow: 0 0 10px #ffd000;
+  z-index: 10;
+}
+
+/* GARIS HORIZONTAL KE TEKS */
+.h-line {
+  position: absolute;
+  width: 70px;
+  height: 4px;
+  background: #ffd000;
+  left: 50%;
+  transform: translateX(0);
+  top: 132px;
+}
+
+/* TEKS */
+.timeline-text {
+  width: 40%;
+}
+
+.timeline-text .year {
+  font-size: 38px;
+  color: #ffd000;
+}
+
+.timeline-text h2 {
+  font-size: 32px;
+  color: gold;
+  margin-bottom: 10px;
+}
+
+.timeline-text p {
+  font-size: 18px;
+  color: #ddd;
+  margin-top: 8px;
+}
+
+/* FOOTER */
+footer {
+  background: #111;
+  padding: 40px;
+  text-align: center;
+}
+.footer-logo {
+  width: 60px;
+}
+.footer-links a {
+  color: #aaa;
+  margin: 0 20px;
+}
+.footer-links a:hover {
+  color: gold;
+}

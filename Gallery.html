@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lamborghini - Gallery</title>
+
+    <link rel="stylesheet" href="gallery.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="Foto/logo-tab.png" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <ul class="nav-left">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Cars.html">Cars</a></li>
+        <li><a href="News.html">News</a></li>
+      </ul>
+
+      <div class="nav-center">
+        <a href="loading.html"><img src="Foto2/Logo.png" alt="Logo" /></a>
+      </div>
+
+      <ul class="nav-right">
+        <li><a href="History.html">History</a></li>
+        <li><a href="Gallery.html" class="active">Gallery</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section id="gallery-hero">
+      <div class="overlay"></div>
+
+      <div class="hero-content fade-in-up">
+        <h1 class="hero-title">Lamborghini Gallery</h1>
+        <p class="hero-sub">Discover the Beauty of Italian Engineering</p>
+      </div>
+    </section>
+
+    <!-- FILTER -->
+    <section id="gallery-filter" class="fade-in-up">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="supercar">Supercar</button>
+      <button class="filter-btn" data-filter="suv">SUV</button>
+      <button class="filter-btn" data-filter="classic">Classic</button>
+      <button class="filter-btn" data-filter="concept">Concept</button>
+    </section>
+
+    <!-- GALLERY GRID -->
+    <section id="gallery-grid">
+      <div class="grid-container">
+        <!-- Note: tambahin/ubah data-title & class sesuai foto -->
+        <div class="grid-item supercar" data-title="Aventador SVJ">
+          <img src="Foto/aventador.jpg" alt="Aventador" />
+        </div>
+
+        <div class="grid-item supercar tall" data-title="Huracán">
+          <img src="Foto/huracan.jpg" alt="Huracan" />
+        </div>
+
+        <div class="grid-item suv wide" data-title="Urus">
+          <img src="Foto2/urus.jpg" alt="Urus" />
+        </div>
+
+        <div class="grid-item classic" data-title="Classic Event">
+          <img src="Foto2/lambo in jakarta.jpg" alt="Event" />
+        </div>
+
+        <div class="grid-item concept wide" data-title="Revuelto Concept">
+          <img src="Foto/The Future of Performance.jpg" alt="Revuelto" />
+        </div>
+
+        <div class="grid-item supercar" data-title="Murciélago">
+          <img src="Foto2/murcielago-cars.png" alt="Murciélago" />
+        </div>
+
+        <!-- Tambah beberapa image lagi supaya grid terasa rame -->
+        <div class="grid-item supercar" data-title="Diablo">
+          <img src="Foto/diablo-cars.png" alt="Diablo" />
+        </div>
+
+        <div class="grid-item classic" data-title="350 GT">
+          <img src="Foto2/350gt-gallery.jpg" alt="350 GT" />
+        </div>
+
+        <div class="grid-item supercar" data-title="Sesto Elemento">
+          <img src="Foto2/sesto-galerry.jpg" alt="Sesto Elemento" />
+        </div>
+
+        <div class="grid-item suv" data-title="Urus Performante">
+          <img src="Foto2/2018 urus.jpg" alt="Urus Performante" />
+        </div>
+
+        <div class="grid-item concept" data-title="Lanzador Concept">
+          <img src="Foto2/2024.jpg" alt="Lanzador" />
+        </div>
+
+        <div class="grid-item supercar" data-title="Essenza SCV12">
+          <img src="Foto2/scv12-cars.png" alt="Essenza" />
+        </div>
+      </div>
+    </section>
+
+    <!-- FULLSCREEN VIEWER -->
+    <div id="viewer" aria-hidden="true">
+      <button id="viewer-close" aria-label="Close">&times;</button>
+      <button id="viewer-prev" class="viewer-nav" aria-label="Previous">
+        &#10094;
+      </button>
+      <img id="viewer-img" src="" alt="Large view" />
+      <button id="viewer-next" class="viewer-nav" aria-label="Next">
+        &#10095;
+      </button>
+      <div id="viewer-caption"></div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-logo">
+          <img src="Foto2/Logo.png" alt="Lamborghini Logo" />
+        </div>
+
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Contact</a>
+        </div>
+
+        <p>&copy; 2025 Faza ALega. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="gallery.js"></script>
+  </body>
+</html>
